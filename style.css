@@ -1,0 +1,45 @@
+body {
+    background-color: #e5e5e5;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Header */
+.chat-header {
+    background-color: #075e54;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Chat area */
+.chat-box {
+    padding: 15px;
+}
+
+/* Message common */
+.message {
+    max-width: 70%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+/* Left message */
+.left {
+    background-color: white;
+}
+
+/* Right message */
+.right {
+    background-color: #dcf8c6;
+    margin-left: auto;
+}
+
+/* Input area */
+.chat-input {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    color: #777;
+}
